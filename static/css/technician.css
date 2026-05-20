@@ -1,0 +1,26 @@
+.tech-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.job {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.status {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.resolve {
+    background: #fb8c00;
+    color: white;
+}
+
+.resolve:hover {
+    background: #ef6c00;
+}

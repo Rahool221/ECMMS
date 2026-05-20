@@ -1,0 +1,62 @@
+<!-- <!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>ECMMS - Technician</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body onload="loadAssigned()">
+    <div class="container">
+        <div class="row" style="justify-content:space-between; align-items:center;">
+            <div>
+                <h1>Technician Dashboard</h1>
+                <small>Update status + add maintenance</small>
+            </div>
+            <div class="actions">
+                <button onclick="loadAssigned()">Refresh</button>
+                <button class="danger" onclick="logout()">Logout</button>
+            </div>
+        </div>
+
+        <div id="tech_list" class="row"></div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+
+</html> -->
+
+<!-- <h2>Technician Panel</h2>
+<button onclick="logout()">Logout</button>
+<div id="jobs"></div>
+<script src="/static/technician.js"></script>
+<button onclick="update('${c._id}')">Resolve</button> -->
+
+<!doctype html>
+<html>
+
+<head>
+    <title>Technician Dashboard</title>
+    <link rel="stylesheet" href="/static/css/base.css">
+    <link rel="stylesheet" href="/static/css/technician.css">
+
+</head>
+
+<body>
+
+    <header>
+        <h2>Technician Dashboard</h2>
+        <button class="danger" onclick="logout()">Logout</button>
+    </header>
+
+    <div class="container">
+        <h3>Assigned Complaints</h3>
+        <div id="jobs"></div>
+    </div>
+
+    <script src="/static/technician.js"></script>
+</body>
+
+</html>

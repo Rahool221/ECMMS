@@ -1,0 +1,46 @@
+/* Page background */
+body {
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main white card */
+.container {
+  background: #ffffff;
+  padding: 40px;
+  width: 420px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+/* Headings */
+.container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #1e3a8a;
+}
+
+.container h3 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Sections */
+.section {
+  margin-bottom: 30px;
+}
+
+/* Inputs */
+.section input {
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+/* Buttons */
+.section button {
+  width: 100%;
+  margin-top: 10px;
+}

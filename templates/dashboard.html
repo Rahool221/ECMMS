@@ -1,0 +1,92 @@
+<!-- <!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>ECMMS - Consumer</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body onload="loadMyComplaints()">
+  <div class="container">
+    <div class="row" style="justify-content:space-between; align-items:center;">
+      <div>
+        <h1>Consumer Dashboard</h1>
+        <small>Create complaint and track status</small>
+      </div>
+      <div class="actions">
+        <button class="danger" onclick="logout()">Logout</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Create Complaint</h2>
+      <select id="c_category">
+        <option value="POWER_FAILURE">POWER_FAILURE</option>
+        <option value="METER_PROBLEM">METER_PROBLEM</option>
+        <option value="LINE_FAULT">LINE_FAULT</option>
+        <option value="OTHER">OTHER</option>
+      </select>
+      <select id="c_priority">
+        <option value="LOW">LOW</option>
+        <option value="MEDIUM" selected>MEDIUM</option>
+        <option value="HIGH">HIGH</option>
+        <option value="URGENT">URGENT</option>
+      </select>
+      <input id="c_location" placeholder="Location (Ward/Area)">
+      <textarea id="c_description" rows="3" placeholder="Describe the problem..."></textarea>
+      <button onclick="createComplaint()">Submit</button>
+    </div>
+
+    <hr />
+    <h2>My Complaints</h2>
+    <div id="my_list" class="row"></div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html> -->
+<!doctype html>
+<html>
+
+<head>
+  <title>Consumer Dashboard</title>
+
+  <link rel="stylesheet" href="/static/css/dashboard.css">
+  <link rel="stylesheet" href="/static/css/base.css">
+
+</head>
+
+<body>
+
+  <h2>Consumer Dashboard</h2>
+  <button id="logoutBtn">Logout</button>
+
+  <hr>
+
+  <h3>Create Complaint</h3>
+
+  <input id="category" placeholder="Category (POWER_FAILURE)"><br><br>
+  <input id="location" placeholder="Location"><br><br>
+  <textarea id="description" placeholder="Description"></textarea><br><br>
+  <select id="priority">
+    <option>LOW</option>
+    <option>MEDIUM</option>
+    <option>HIGH</option>
+  </select><br><br>
+
+  <button id="submitComplaintBtn">Submit Complaint</button>
+
+
+
+  <hr>
+
+  <h3>My Complaints</h3>
+  <div id="complaints"></div>
+  <script src="/static/dashboard.js"></script>
+  <script src="{{ url_for('static', filename='dashboard.js') }}"></script>
+</body>
+
+</html>
+
+</body>
+
+</html>

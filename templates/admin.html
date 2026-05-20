@@ -1,0 +1,102 @@
+<!-- <!-- <!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>ECMMS - Admin</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body onload="loadAllComplaints()">
+  <div class="container">
+    <div class="row" style="justify-content:space-between; align-items:center;">
+      <div>
+        <h1>Admin Dashboard</h1>
+        <small>View all complaints and assign technicians</small>
+      </div>
+      <div class="actions">
+        <button onclick="loadAllComplaints()">Refresh</button>
+        <button class="danger" onclick="logout()">Logout</button>
+      </div>
+    </div>
+
+    <table class="table">
+      <thead>
+        <tr>
+          <th>ComplaintId</th><th>Category</th><th>Priority</th><th>Status</th>
+          <th>ConsumerId</th><th>AssignedTech</th><th>Location</th><th>Assign</th>
+        </tr>
+      </thead>
+      <tbody id="admin_tbody"></tbody>
+    </table>
+
+    <hr />
+    <div class="notice">
+      Paste the TECHNICIAN user's MongoDB <b>_id</b> in the TechnicianId box to assign.
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html> -->
+<!-- <!doctype html>
+<html>
+<head>
+  <title>Admin Panel</title>
+</head>
+<body>
+
+<h2>Admin Panel</h2>
+
+<div id="complaints"></div>
+
+<script src="/static/admin.js"></script>
+</body>
+</html> --> -->
+
+<!-- <!doctype html>
+<html>
+
+<head>
+    <title>Admin Panel</title>
+</head>
+
+<body>
+<h1 style="color:red">ADMIN TEMPLATE LOADED</h1>
+<button style="font-size:20px" onclick="logout()">LOGOUT</button>
+<hr>
+
+    <h2>Admin Panel</h2>
+
+    <div id="complaints"></div>
+
+    <script src="/static/admin.js"></script>
+</body>
+
+</html> -->
+
+<!doctype html>
+<html>
+
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="/static/css/base.css">
+  <link rel="stylesheet" href="/static/css/admin.css">
+
+
+</head>
+
+<body>
+
+  <header>
+    <h2>Admin Dashboard</h2>
+    <button class="danger" onclick="logout()">Logout</button>
+  </header>
+
+  <div class="container">
+    <h3>All Complaints</h3>
+    <div id="complaints"></div>
+  </div>
+
+  <script src="/static/admin.js"></script>
+</body>
+
+</html>
